@@ -1,19 +1,34 @@
-# Comfort1001 Utilities
+# Comfort1001 Application
 
-A small Python utility collection for strict JSON parsing and SVG chart generation. The included modules use only the Python standard library and do not require credentials or external services.
+A small generic FastAPI application with strict JSON parsing and SVG chart utilities. It uses no credentials, external services, or personal data.
 
 ## Installation
 
-Python 3.11 or newer is required. No third-party packages are needed for the included modules.
+Python 3.11 or newer is required.
 
 ```sh
 python3 -m venv .venv
 source .venv/bin/activate
+python -m pip install -r requirements.txt
 ```
 
 On Windows, activate the environment with `.venv\Scripts\activate` instead.
 
 ## Usage
+
+Start the application:
+
+```sh
+python main.py
+```
+
+Open `http://127.0.0.1:8000` in a browser. The `HOST` and `PORT` environment variables can override the default address and port. For development with automatic reloading, run:
+
+```sh
+python -m uvicorn app:app --reload
+```
+
+The application provides a health endpoint at `/api/health` and an echo endpoint at `/api/echo?message=Hello`.
 
 Parse JSON while rejecting duplicate keys and non-finite numbers:
 
@@ -38,4 +53,4 @@ path = render_chart(chart, "output")
 print(path)
 ```
 
-The chart is written to the `output` directory. Generated charts and other local output should remain untracked.
+Generated charts and other local output should remain untracked.
