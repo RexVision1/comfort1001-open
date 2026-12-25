@@ -1,0 +1,56 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+.oci/
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated output, logs, data, and media
+charts/
+reports/
+logs/
+data/
+cache/
+output/
+*.log
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.svg
+*.mp3
+*.mp4
+*.mov
+*.wav
+*.csv
+*.jsonl
+*.sqlite
+*.db
+*.dump
+
+# Backups and archives
+*.bak
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# Editor and OS metadata
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
